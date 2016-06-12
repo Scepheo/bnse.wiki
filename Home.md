@@ -9,7 +9,7 @@ bnse adds code to both the game engine Lua (GE) and vehicle Lua.
 
 ### Game Engine Lua
 
-* Events
+* [[Events|Game Engine Events]]
 * Timers
 * Triggers
 
