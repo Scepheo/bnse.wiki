@@ -16,4 +16,4 @@ bnse adds code to both the game engine Lua (GE) and vehicle Lua.
 
 ### Vehicle Lua
 
-* Automatic extension loading
+* [[Automatic extension loading|Automatic extension loading]]
