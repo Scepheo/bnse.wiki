@@ -5,7 +5,7 @@ bnse is a mod for [BeamNG.drive](http://www.beamng.com/), extending the existing
 
 ## Functionality
 
-bnse adds code to both the game engine Lua (GE) and vehicle Lua.
+bnse adds code to both the game engine Lua (GE) and vehicle Lua, along with some extensions for scenarios.
 
 ### Game Engine Lua
 
@@ -17,3 +17,7 @@ bnse adds code to both the game engine Lua (GE) and vehicle Lua.
 ### Vehicle Lua
 
 * [[Automatic extension loading|Automatic extension loading]]
+
+### Scenarios
+
+* [[Resettable Scenario|Resettable Scenarios]]
