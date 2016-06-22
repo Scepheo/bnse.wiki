@@ -10,7 +10,12 @@ In addition, the following scenario extensions are available (include in the `ex
 * `resettable_race` Replacement for the default-added `race` extension: doesn't change any functionality, but ensures that waypoint trigger state is maintained when the vehicle is reset.
 * `resettable_checkpoints` Extension that allows the player to respawn at the last checkpoint they triggered.
 
+`resettable_checkpoints` uses the "reload vehicle" command to restart the scenario. This command is normally disabled in scenario, so if you're using `resettable_checkpoints`, enable it by adding this to your scenario json:
+
+    "whiteListActions": [ "reload_vehicle" ]
+
 In short, to create a simple functional checkpoint scenario, include the following in the scenario json:
     
     "managedRestart": true,
     "extensions": ["resettable_checkpoints", "resettable_race"],
+    "whiteListActions": [ "reload_vehicle" ]
