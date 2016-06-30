@@ -21,3 +21,4 @@ bnse adds code to both the game engine Lua (GE) and vehicle Lua, along with some
 ### Scenarios
 
 * [[Resettable Scenario|Resettable Scenarios]]
+* [[Joker Lap|Joker Lap]]
